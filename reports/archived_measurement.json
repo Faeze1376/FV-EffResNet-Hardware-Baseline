@@ -1,0 +1,22 @@
+{
+  "simulation": {
+    "cycles": 71065732,
+    "modeled_seconds_at_40mhz": 1.7766433,
+    "class": 184,
+    "bit_exact_logits": 600,
+    "axi_reads": 1385920,
+    "axi_writes": 1233205,
+    "log_sha256": "a7d0941a4cb8a4eb3e32f02f6330a5c685c83bc95eba668181bd4f73ecc582ad"
+  },
+  "board": {
+    "clock_mhz": 40.0,
+    "setup_slack_ns": 1.184,
+    "hold_slack_ns": 0.042,
+    "resources": {
+      "Slice LUTs": 9077.0,
+      "Slice Registers": 6353.0,
+      "Block RAM Tile": 128.5,
+      "DSPs": 61.0
+    }
+  }
+}
